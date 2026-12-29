@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "title": "Ask about Pandyra Party Time!",
+  "intro": "Curious how something works? Every message is read.",
+  "subject": "Question: {summary}",
+  "replyTo": "email",
+  "name": "name",
+  "submit": "Send question",
+  "fields": [
+    {
+      "id": "summary",
+      "type": "text",
+      "label": "What is it about?",
+      "hint": "One line.",
+      "required": true,
+      "maxLength": 120,
+      "autocomplete": "off"
+    },
+    {
+      "id": "details",
+      "type": "textarea",
+      "label": "Your question",
+      "required": true,
+      "maxLength": 2000,
+      "rows": 6
+    },
+    {
+      "id": "name",
+      "type": "text",
+      "label": "Name",
+      "maxLength": 64,
+      "autocomplete": "name"
+    },
+    {
+      "id": "email",
+      "type": "email",
+      "label": "E-mail",
+      "hint": "Only if you'd like a reply.",
+      "maxLength": 254,
+      "autocomplete": "email"
+    }
+  ]
+}
